@@ -24,14 +24,14 @@ loadLetter();
 
 const songs = [
   {
-    title: "Bạn Thân Em",
+    title: "BẠN THÂN EM",
     cover: "style/sound/Trinh (9).jpg",
-    src: "style/sound/Bạn Thân Em.mp3",
+    src: "style/sound/BẠN THÂN EM.mp3",
   },
   {
     title: "Từng Là Của Nhau",
     cover: "style/sound/Trinh (1).jpg",
-    src: "style/sound/Từng Là Của Nhau.mp3",
+    src: "style/sound/TỪNG LÀ CỦA NHAU.mp3",
   },
   {
     title: "Khi Nào",
