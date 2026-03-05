@@ -40,7 +40,7 @@ const songs = [
   },
   {
     title: "Có Tất Cả Nhưng Thiếu Anh",
-    cover: "style/sound/Trinh (6).jpg",
+    cover: "style/sound/Trinh (7).jpg",
     src: "style/sound/Có Tất Cả Nhưng Thiếu Anh.mp3",
   },
 ];
